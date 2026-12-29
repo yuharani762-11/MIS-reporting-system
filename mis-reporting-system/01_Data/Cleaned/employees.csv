@@ -1,0 +1,31 @@
+employee_id,employee_name,gender,department_id,designation,region_id,joining_date,monthly_salary,status
+E001,Rajesh Iyer,M,D01,Sales Manager,R02,2018-05-03,115000,Active
+E002,Vikram Singh,M,D01,Senior Sales Executive,R01,2020-08-01,72000,Active
+E003,Meera Pillai,F,D01,Senior Sales Executive,R04,2022-08-21,70000,Active
+E004,Arjun Das,M,D01,Sales Executive,R03,2022-09-28,48000,Active
+E005,Neha Sharma,F,D01,Sales Executive,R01,2024-04-04,46000,Active
+E006,Rohit Jain,M,D01,Sales Executive,R05,2018-02-25,44000,Active
+E007,Sneha Kulkarni,F,D02,Sales Manager,R04,2019-07-04,105000,Active
+E008,Imran Khan,M,D02,Senior Sales Executive,R01,2023-09-28,62000,Active
+E009,Pooja Reddy,F,D02,Sales Executive,R02,2023-12-21,42000,Active
+E010,Sanjay Yadav,M,D02,Sales Executive,R05,2023-03-30,38000,Active
+E011,Ritika Sen,F,D02,Sales Executive,R03,2021-09-19,39000,Active
+E012,Manish Patel,M,D02,Sales Executive,R04,2023-06-04,41000,Active
+E013,Amit Verma,M,D03,Sales Manager,R01,2023-02-22,100000,Active
+E014,Divya Krishnan,F,D03,Senior Sales Executive,R02,2022-07-04,64000,Active
+E015,Harsh Mehta,M,D03,Sales Executive,R04,2023-07-31,43000,Active
+E016,Farhan Ali,M,D03,Sales Executive,R03,2021-12-12,40000,Active
+E017,Kavya Shetty,F,D03,Sales Executive,R02,2019-09-10,41000,Active
+E018,Priya Nair,F,D04,Sales Manager,R02,2017-01-11,98000,Active
+E019,Nitin Chauhan,M,D04,Senior Sales Executive,R01,2023-11-21,58000,Active
+E020,Ayesha Shaikh,F,D04,Sales Executive,R04,2017-11-27,38000,Active
+E021,Tarun Bose,M,D04,Sales Executive,R03,2018-03-30,36000,Active
+E022,Shreya Joshi,F,D04,Sales Executive,R05,2020-03-22,37000,Active
+E023,Karan Malhotra,M,D05,Marketing Manager,R01,2018-02-06,95000,Active
+E024,Isha Kapoor,F,D05,Marketing Executive,R04,2022-01-16,45000,Active
+E025,Deepa Menon,F,D06,Operations Manager,R02,2017-02-17,92000,Active
+E026,Vivek Tiwari,M,D06,MIS Executive,R02,2022-07-02,38000,Active
+E027,Suresh Gupta,M,D07,Finance Manager,R04,2024-08-14,110000,Active
+E028,Nandini Ghosh,F,D07,Accounts Executive,R04,2020-07-11,42000,Active
+E029,Anita Rao,F,D08,HR Manager,R02,2019-05-12,90000,Active
+E030,Gaurav Mishra,M,D08,HR Executive,R02,2021-06-16,36000,Active

@@ -1,0 +1,40 @@
+/* Look: green-bar computer printout paper, the classic MIS report */
+:root{--paper:#fdfefb;--band:#e3f1de;--ink:#17245c;--blue:#1d3b8b;--red:#c0362c;--amber:#d98a0b;--rule:#9fbf98}
+*{box-sizing:border-box}
+body{margin:0;background:#c9d6c5;color:var(--ink);font:15px/1.55 Verdana,"Segoe UI",sans-serif;padding:28px 12px}
+main{max-width:940px;margin:auto;padding:30px 62px 40px;position:relative;
+  background:repeating-linear-gradient(var(--paper) 0 56px,var(--band) 56px 112px)}
+/* tractor-feed holes down both edges */
+main::before,main::after{content:"";position:absolute;top:0;bottom:0;width:34px;
+  background:radial-gradient(circle at 50% 14px,#c9d6c5 6px,transparent 7px) 0 0/100% 28px}
+main::before{left:0;border-right:2px dashed var(--rule)}
+main::after{right:0;border-left:2px dashed var(--rule)}
+h1,h2,h3{font-family:"Courier New",Courier,monospace;margin:0 0 10px}
+h1{font-size:44px;line-height:1.1;letter-spacing:-1px}
+h2{font-size:23px}h3{font-size:18px;margin-top:22px}
+section{border-top:3px double var(--blue);padding:20px 0 14px}
+header{padding-bottom:18px}header p{margin:6px 0 0;font-size:16px}
+.hint{font-size:13px;margin:8px 0}
+button,.downloads a{font:700 16px "Courier New",monospace;background:var(--blue);color:#fff;border:2px solid var(--blue);padding:10px 18px;cursor:pointer;text-decoration:none;box-shadow:4px 4px 0 var(--rule)}
+button:active,.downloads a:active{transform:translate(4px,4px);box-shadow:none}
+button.plain{background:var(--paper);color:var(--blue)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.drop{display:flex;flex-wrap:wrap;gap:14px;align-items:center;border:2px dashed var(--blue);background:var(--paper);padding:18px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+label{display:flex;flex-direction:column;font-size:13px;gap:4px}
+label.check{flex-direction:row;margin-bottom:14px}
+select,input:not([type=checkbox]):not([type=file]){font:inherit;padding:7px;border:1px solid var(--blue);background:#fff;color:var(--ink);width:100%}
+.sieve{display:flex;height:64px;gap:4px;margin:6px 0 10px}
+.sieve span{min-width:14px}
+.keep{background:var(--blue)}.dup{background:var(--amber)}.bad{background:var(--red)}
+.key{display:flex;flex-wrap:wrap;gap:22px;list-style:none;padding:0;margin:0 0 18px}
+.key i{display:inline-block;width:13px;height:13px;margin-right:7px}
+.key b{font:700 22px "Courier New",monospace;margin-right:4px}
+table.bar{border-collapse:collapse;width:100%;background:var(--paper)}
+.bar th,.bar td{border-bottom:1px dotted var(--rule);padding:6px 10px;text-align:left;font-weight:400}
+.bar td:last-child{font:700 15px "Courier New",monospace;text-align:right;white-space:nowrap}
+.months th{width:90px;white-space:nowrap}.track{width:100%}.track span{display:block;height:16px;background:var(--blue)}
+.downloads{display:flex;flex-wrap:wrap;gap:16px}
+.alert{border:2px solid var(--red);background:#fff0ee;padding:10px 14px}
+.alert.ok{border-color:#2f7d32;background:#eef8ec}
+@media(max-width:640px){main{padding:24px 44px}main::before,main::after{width:26px}h1{font-size:32px}}

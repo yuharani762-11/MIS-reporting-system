@@ -1,0 +1,9 @@
+department_name,department_type,headcount,revenue,target,achievement_pct,status
+Enterprise Sales,Sales,6,82708964,76340000,108.34,Achieved
+Channel Sales,Sales,5,40990010,45330000,90.43,Missed
+Retail Sales,Sales,6,35792734,40780000,87.77,Missed
+Online Sales,Sales,5,21011571,27090000,77.56,Missed
+Marketing,Support,2,0,0,NULL,No sales target
+Operations,Support,2,0,0,NULL,No sales target
+Finance,Support,2,0,0,NULL,No sales target
+Human Resources,Support,2,0,0,NULL,No sales target

@@ -1,0 +1,209 @@
+raw_excel_row,transaction_id,issue_found,action_taken
+3,T01205,Quantity missing,Rejected (cannot be recovered)
+18,T00015,Date stored as text in another format,Converted to real date
+31,T01201,Quantity missing,Rejected (cannot be recovered)
+52,T01039,Unit price missing,Filled from product master
+56,T00050,Date stored as text in another format,Converted to real date
+61,T01208,Quantity zero or negative,Rejected
+62,T00055,Date stored as text in another format,Converted to real date
+68,T00061,Date stored as text in another format,Converted to real date
+69,T00062,Wrong case / spaces in customer type,Standardised
+77,T00070,Wrong case / spaces in customer type,Standardised
+80,T00073,Wrong case / spaces in customer type,Standardised
+81,T00074,Date stored as text in another format,Converted to real date
+82,T00075,Date stored as text in another format,Converted to real date
+88,T00081,Wrong case / spaces in customer type,Standardised
+91,T00084,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+98,T00091,Date stored as text in another format,Converted to real date
+104,T00097,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+118,T00110,Discount missing,Set to 0%
+123,T00114,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+128,T01213,Employee ID not in employee master,Rejected
+140,T00130,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+141,T00131,Region missing,Filled from employee master
+154,T00143,Region missing,Filled from employee master
+159,T00148,Duplicate transaction ID,Removed
+161,T00150,Unit price missing,Filled from product master
+162,T00151,Date stored as text in another format,Converted to real date
+164,T00153,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+167,T00156,Date stored as text in another format,Converted to real date
+179,T00168,Date stored as text in another format,Converted to real date
+181,T00170,Wrong case / spaces in customer type,Standardised
+183,T01211,Employee ID not in employee master,Rejected
+184,T00172,Unit price missing,Filled from product master
+185,T01202,Quantity missing,Rejected (cannot be recovered)
+204,T00191,Date stored as text in another format,Converted to real date
+223,T00210,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+225,T00015,Duplicate transaction ID,Removed
+226,T00212,Payment mode missing,Set to Not Specified
+229,T00215,Region missing,Filled from employee master
+245,T00231,Date stored as text in another format,Converted to real date
+259,T00245,Discount missing,Set to 0%
+268,T00254,Discount missing,Set to 0%
+276,T00262,Discount missing,Set to 0%
+290,T00276,Region missing,Filled from employee master
+310,T00296,Date stored as text in another format,Converted to real date
+311,T00297,Date stored as text in another format,Converted to real date
+314,T00299,Wrong case / spaces in customer type,Standardised
+319,T00304,Discount missing,Set to 0%
+320,T00305,Unit price missing,Filled from product master
+322,T00307,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+331,T00316,Wrong case / spaces in customer type,Standardised
+334,T01212,Employee ID not in employee master,Rejected
+338,T00322,Payment mode missing,Set to Not Specified
+349,T00332,Duplicate transaction ID,Removed
+361,T00344,Wrong case / spaces in customer type,Standardised
+363,T00346,Wrong case / spaces in customer type,Standardised
+366,T00349,Date stored as text in another format,Converted to real date
+370,T00353,Payment mode missing,Set to Not Specified
+371,T01206,Quantity missing,Rejected (cannot be recovered)
+374,T00356,Date stored as text in another format,Converted to real date
+377,T00359,Discount missing,Set to 0%
+381,T00363,Date stored as text in another format,Converted to real date
+388,T00370,Region missing,Filled from employee master
+389,T00371,Date stored as text in another format,Converted to real date
+398,T00380,Wrong case / spaces in customer type,Standardised
+405,T01204,Quantity missing,Rejected (cannot be recovered)
+417,T00397,Date stored as text in another format,Converted to real date
+419,T00399,Date stored as text in another format,Converted to real date
+424,T00404,Wrong case / spaces in customer type,Standardised
+425,T00405,Date stored as text in another format,Converted to real date
+426,T00406,Unit price missing,Filled from product master
+429,T00409,Duplicate transaction ID,Removed
+432,T00412,Discount missing,Set to 0%
+434,T00414,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+437,T00708,Date stored as text in another format,Converted to real date
+439,T00418,Date stored as text in another format,Converted to real date
+440,T00419,Date stored as text in another format,Converted to real date
+448,T00426,Unit price missing,Filled from product master
+450,T00428,Discount missing,Set to 0%
+454,T00432,Region missing,Filled from employee master
+473,T00451,Date stored as text in another format,Converted to real date
+478,T00456,Discount missing,Set to 0%
+499,T00216,Duplicate transaction ID,Removed
+500,T00477,Payment mode missing,Set to Not Specified
+506,T00483,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+512,T00489,Wrong case / spaces in customer type,Standardised
+514,T00491,Unit price missing,Filled from product master
+516,T00493,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+519,T00496,Discount missing,Set to 0%
+520,T00497,Unit price missing,Filled from product master
+522,T00499,Region missing,Filled from employee master
+528,T00505,Date stored as text in another format,Converted to real date
+530,T00507,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+534,T00511,Duplicate transaction ID,Removed
+541,T00518,Region missing,Filled from employee master
+543,T00520,Payment mode missing,Set to Not Specified
+554,T00531,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+555,T00532,Discount missing,Set to 0%
+569,T00546,Duplicate transaction ID,Removed
+572,T00549,Date stored as text in another format,Converted to real date
+586,T00612,Payment mode missing,Set to Not Specified
+596,T00572,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+617,T00593,Region missing,Filled from employee master
+618,T00594,Date stored as text in another format,Converted to real date
+625,T00601,Date stored as text in another format,Converted to real date
+636,T00612,Duplicate transaction ID,Removed
+637,T00308,Duplicate transaction ID,Removed
+641,T00616,Date stored as text in another format,Converted to real date
+646,T00621,Wrong case / spaces in customer type,Standardised
+649,T00624,Date stored as text in another format,Converted to real date
+659,T00634,Date stored as text in another format,Converted to real date
+660,T00445,Duplicate transaction ID,Removed
+671,T00645,Date stored as text in another format,Converted to real date
+673,T00647,Unit price missing,Filled from product master
+674,T00648,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+679,T00653,Date stored as text in another format,Converted to real date
+688,T00662,Discount missing,Set to 0%
+700,T00674,Region missing,Filled from employee master
+702,T00428,Duplicate transaction ID,Removed
+705,T00678,Date stored as text in another format,Converted to real date
+709,T00682,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+710,T00683,Unit price missing,Filled from product master
+716,T00689,Date stored as text in another format,Converted to real date
+719,T00692,Date stored as text in another format,Converted to real date
+722,T00695,Date stored as text in another format,Converted to real date
+737,T00708,Duplicate transaction ID,Removed
+738,T00709,Date stored as text in another format,Converted to real date
+739,T00710,Date stored as text in another format,Converted to real date
+743,T00714,Discount missing,Set to 0%
+752,T00723,Date stored as text in another format,Converted to real date
+758,T00729,Region missing,Filled from employee master
+763,T00733,Payment mode missing,Set to Not Specified
+769,T01203,Quantity missing,Rejected (cannot be recovered)
+791,T00758,Wrong case / spaces in customer type,Standardised
+793,T00760,Date stored as text in another format,Converted to real date
+799,T00765,Duplicate transaction ID,Removed
+801,T01207,Quantity zero or negative,Rejected
+814,T00779,Date stored as text in another format,Converted to real date
+818,T01214,Date outside FY 2025-26,Rejected
+823,T00787,Discount missing,Set to 0%
+828,T00792,Discount missing,Set to 0%
+831,T00954,Date stored as text in another format,Converted to real date
+833,T00796,Duplicate transaction ID,Removed
+834,T00797,Date stored as text in another format,Converted to real date
+835,T00798,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+840,T00803,Date stored as text in another format,Converted to real date
+851,T00814,Discount missing,Set to 0%
+855,T00818,Region missing,Filled from employee master
+858,T00821,Date stored as text in another format,Converted to real date
+866,T00828,Unit price missing,Filled from product master
+870,T00832,Region missing,Filled from employee master
+877,T00839,Duplicate transaction ID,Removed
+879,T00841,Unit price missing,Filled from product master
+883,T01210,Quantity zero or negative,Rejected
+887,T00848,Wrong case / spaces in customer type,Standardised
+892,T00853,Date stored as text in another format,Converted to real date
+895,T00856,Duplicate transaction ID,Removed
+898,T00859,Discount missing,Set to 0%
+904,T00865,Duplicate transaction ID,Removed
+905,T01209,Quantity zero or negative,Rejected
+919,T00879,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+944,T00904,Duplicate transaction ID,Removed
+950,T00910,Date stored as text in another format,Converted to real date
+961,T00921,Payment mode missing,Set to Not Specified
+968,T00928,Unit price missing,Filled from product master
+976,T00936,Wrong case / spaces in customer type,Standardised
+982,T00942,Payment mode missing,Set to Not Specified
+984,T00944,Wrong case / spaces in customer type,Standardised
+985,T00377,Duplicate transaction ID,Removed
+987,T00946,Date stored as text in another format,Converted to real date
+995,T00954,Duplicate transaction ID,Removed
+1002,T00690,Duplicate transaction ID,Removed
+1004,T00962,Date stored as text in another format,Converted to real date
+1019,T00977,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+1022,T00980,Wrong case / spaces in customer type,Standardised
+1040,T00998,Discount missing,Set to 0%
+1050,T01008,Region missing,Filled from employee master
+1063,T01021,Duplicate transaction ID,Removed
+1066,T01024,Region missing,Filled from employee master
+1070,T01028,Discount missing,Set to 0%
+1073,T01031,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+1076,T01034,Date stored as text in another format,Converted to real date
+1081,T01039,Duplicate transaction ID,Removed
+1089,T01047,Unit price missing,Filled from product master
+1097,T01055,Discount missing,Set to 0%
+1098,T01056,Date stored as text in another format,Converted to real date
+1112,T01070,Date stored as text in another format,Converted to real date
+1127,T01085,Region missing,Filled from employee master
+1133,T01091,Date stored as text in another format,Converted to real date
+1141,T01099,Wrong case / spaces in customer type,Standardised
+1143,T01101,Duplicate transaction ID,Removed
+1152,T01110,Date stored as text in another format,Converted to real date
+1156,T00420,Duplicate transaction ID,Removed
+1157,T01114,Duplicate transaction ID,Removed
+1160,T01215,Date outside FY 2025-26,Rejected
+1168,T01124,Date stored as text in another format,Converted to real date
+1170,T01126,Payment mode missing,Set to Not Specified
+1174,T01130,Region missing,Filled from employee master
+1183,T01139,Date stored as text in another format,Converted to real date
+1187,T01143,Duplicate transaction ID,Removed
+1189,T01145,Extra spaces / lower case in employee ID,Trimmed and upper-cased
+1201,T01157,Region missing,Filled from employee master
+1204,T01160,Date stored as text in another format,Converted to real date
+1217,T01173,Date stored as text in another format,Converted to real date
+1223,T00471,Duplicate transaction ID,Removed
+1224,T01179,Wrong case / spaces in customer type,Standardised
+1236,T00589,Duplicate transaction ID,Removed
+1238,T01192,Duplicate transaction ID,Removed
+1242,T01196,Unit price missing,Filled from product master

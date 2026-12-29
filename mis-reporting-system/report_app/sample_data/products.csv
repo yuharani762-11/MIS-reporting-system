@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,NovaBook Business Laptop,Hardware,56000,42800
+P002,NovaStation Desktop,Hardware,48000,37600
+P003,NovaServe Rack Server,Hardware,245000,189500
+P004,24-Port Network Switch,Networking,18500,13000
+P005,NovaGuard Firewall,Networking,85000,57800
+P006,Laser Printer Pro,Peripherals,22000,17200
+P007,Online UPS 2KVA,Peripherals,14500,10900
+P008,Office Suite Licence,Software,9500,5200
+P009,Endpoint Security Pack,Software,3200,1500
+P010,NovaERP Licence,Software,150000,60000
+P011,Cloud Backup Subscription,Services,24000,11500
+P012,Annual Maintenance Contract,Services,45000,24700

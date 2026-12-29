@@ -1,0 +1,4 @@
+flask>=3.1
+openpyxl
+python-pptx
+mysql-connector-python

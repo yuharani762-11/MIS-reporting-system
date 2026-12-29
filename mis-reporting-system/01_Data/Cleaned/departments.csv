@@ -1,0 +1,9 @@
+department_id,department_name,department_type,department_head
+D01,Enterprise Sales,Sales,Rajesh Iyer
+D02,Retail Sales,Sales,Sneha Kulkarni
+D03,Channel Sales,Sales,Amit Verma
+D04,Online Sales,Sales,Priya Nair
+D05,Marketing,Support,Karan Malhotra
+D06,Operations,Support,Deepa Menon
+D07,Finance,Support,Suresh Gupta
+D08,Human Resources,Support,Anita Rao

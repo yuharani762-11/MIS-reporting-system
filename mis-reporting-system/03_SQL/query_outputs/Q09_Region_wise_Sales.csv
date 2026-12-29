@@ -1,0 +1,6 @@
+region_name,transactions,quantity_sold,revenue,salespeople,revenue_per_salesperson
+North,339,2119,55869064,5,11173813
+South,262,1520,39939813,5,7987963
+East,226,1494,34338524,4,8584631
+West,234,1354,31964632,5,6392926
+Central,139,790,18391246,3,6130415

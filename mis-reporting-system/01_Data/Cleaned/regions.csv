@@ -1,0 +1,6 @@
+region_id,region_name,head_office_city
+R01,North,Delhi
+R02,South,Bengaluru
+R03,East,Kolkata
+R04,West,Mumbai
+R05,Central,Bhopal
